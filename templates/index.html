@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Sudoku for Kindle</title>
+        <link
+            rel="stylesheet"
+            href="{{ url_for('static', filename='css/style.css') }}"
+        />
+    </head>
+    <body>
+        <div class="container">
+            <h1 class="title">Sudoku for Kindle</h1>
+            <div class="difficulty-buttons">
+                <a href="{{ url_for('play', difficulty='easy') }}" class="btn"
+                    >Easy</a
+                >
+                <a href="{{ url_for('play', difficulty='medium') }}" class="btn"
+                    >Medium</a
+                >
+                <a href="{{ url_for('play', difficulty='hard') }}" class="btn"
+                    >Hard</a
+                >
+            </div>
+        </div>
+    </body>
+</html>
